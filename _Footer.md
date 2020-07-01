@@ -1,1 +1,1 @@
-JX is owned and maintained by hb432.
+JX is owned and maintained by RepComm and hb432.
