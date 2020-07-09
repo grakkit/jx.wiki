@@ -1,1 +1,1 @@
-[Overview](https://github.com/hb432/grakkit/wiki) | Item
+[Overview](https://github.com/hb432/grakkit/wiki) | [Bar](https://github.com/hb432/grakkit/wiki/Bar) | [Block](https://github.com/hb432/grakkit/wiki/Block) | Item | [Entity](https://github.com/hb432/grakkit/wiki/Entity) | [Location](https://github.com/hb432/grakkit/wiki/Location) | [Modifier](https://github.com/hb432/grakkit/wiki/Modifier) | [Vector](https://github.com/hb432/grakkit/wiki/Vector)
